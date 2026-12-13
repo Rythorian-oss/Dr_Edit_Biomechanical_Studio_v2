@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\AudioTrackControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\BiomechLevelMeter.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI\BiomechRotaryKnob.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI\BiomechSpectrogramControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI\WaveformCanvas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
